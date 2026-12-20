@@ -1,0 +1,7 @@
+{
+  "name": "dead-rounds",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node DeadRounds-server.js" },
+  "engines": { "node": ">=18" }
+}
