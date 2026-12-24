@@ -29,7 +29,7 @@ Touch controls appear automatically on touch devices (left stick moves, right st
 
 ## What is in the game
 
-- **9 classes** — Gunman, Tank, Assassin, Medic, Demolisher, Sniper, Pyro, Voltcaster and Hunk, each with its own weapon and an active skill with its own cooldown. Medic, Demolisher, Sniper, Pyro and Voltcaster unlock as you defeat bosses.
+- **10 classes** — Gunman, Tank, Assassin, Medic, Demolisher, Sniper, Pyro, Voltcaster, Hunk and the Archer (Recurve Bow — piercing arrows and a seven-arrow Volley), each with its own weapon and an active skill with its own cooldown. Medic, Demolisher, Sniper, Pyro and Voltcaster unlock as you defeat bosses.
 - **9 zombie kinds** — Walker, Runner, Brute, Spitter, Exploder, Leaper, Blight, Swarmer and Necromancer. New kinds unlock as waves go up.
 - **Elites** — every 5th wave has an elite: either the Horned Brute, or an elemental golem hunt (earth, sand, fire, ice). Collect all four heads and they merge into the Primal Golem.
 - **5 bosses**, every 10th wave, each with 3 phases and its own attack kit; after wave 50 they loop with more health and damage.
