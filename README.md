@@ -37,7 +37,7 @@ Touch controls appear automatically on touch devices (left stick moves, right st
 - **Items & drops** — health, ammo boost, freeze, bomb, shield and scrap dropped by zombies and bosses.
 - **Per-wave events** — Blackout, Supply Drop, Horde Rush, Gold Rush, Toxic Rain, and an optional curse vote (+50% zombie HP for extra scrap).
 - **Maps** — five themed arenas (Iron Foundry, Brood Hive, Frozen Reactor, Siege Wasteland, Oblivion Rift) with destructible props that each do something.
-- **Between runs** — scrap buys pets (Scrap Hound, Spark Drone, Med-Bot, Ember Wisp) and class skins in the Scrap Shop; the Book in the main menu documents every class, zombie, boss and map prop; achievements pay scrap.
+- **Between runs** — scrap buys pets (Scrap Hound, Spark Drone, Med-Bot, Ember Wisp) and class skins in the Scrap Shop; the Book in the main menu documents every class, zombie, boss, elite and map prop; achievements pay scrap.
 
 ## Repository layout
 
